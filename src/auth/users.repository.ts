@@ -1,5 +1,5 @@
 import { Repository } from 'typeorm';
-import { User } from './auth.entity';
+import { User } from './user.entity';
 import { AuthCredentialsDto } from './auth-credentials.dto';
 import { InjectRepository } from '@nestjs/typeorm';
 import {
